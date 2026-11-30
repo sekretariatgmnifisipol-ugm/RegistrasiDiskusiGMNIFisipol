@@ -375,7 +375,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 
           </fieldset>
           <p class="form-msg" id="form-msg" role="alert"></p>
           <button class="btn" type="submit" id="submit"><span class="spin" aria-hidden="true"></span><span class="lbl">Daftar &amp; ambil kupon</span></button>
-          <p class="privacy">Data hanya dipakai panitia DPK GMNI Fisipol UGM untuk logistik konsumsi dan laporan acara.</p>
+          <p class="privacy">Data hanya dipakai panitia DPK GMNI Fisipol UGM untuk logistik konsumsi dan laporan acara. Jumlah HP yang membuka halaman ini ikut dihitung dengan kode acak.</p>
         </form>
       </div>
     </div>
@@ -519,6 +519,19 @@ function validate(){
   if (a.length<2){ setErr("asal","Tulis asal kampus, komunitas, atau tulis “warga”."); ok=false; } else setErr("asal");
   return ok;
 }
+// Hitung halaman dibuka (scan QR) sekali per tab, tanpa data pribadi.
+(() => {
+  const u = new URL(location.href), qr = u.searchParams.has("qr");
+  if (qr){ u.searchParams.delete("qr"); history.replaceState(null, "", u); }
+  try{ if (sessionStorage.getItem(STORE+"-scan")) return; }catch{}
+  const send = () => {
+    if (document.visibilityState !== "visible" || !CONFIG.SCRIPT_URL || !location.hostname.endsWith("github.io")) return;
+    document.removeEventListener("visibilitychange", send);
+    try{ sessionStorage.setItem(STORE+"-scan","1"); }catch{}
+    fetch(CONFIG.SCRIPT_URL,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({action:"scan",id:deviceId(),sumber:qr?"QR":""})}).catch(()=>{});
+  };
+  document.addEventListener("visibilitychange", send); send();
+})();
 async function post(payload){
   const r = await fetch(CONFIG.SCRIPT_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
   if (!r.ok) throw new Error("HTTP "+r.status);
