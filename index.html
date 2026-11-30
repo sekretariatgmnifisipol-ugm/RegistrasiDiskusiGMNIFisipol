@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mimbar Bebas · Registrasi Diskusi Perdana GMNI Fisipol UGM</title>
-<meta name="description" content="Maklumat Taman Sansiro: tentang asap yang dibiarkan dan hutan yang dikorbankan. Senin, 30 November 2026, Taman Sansiro Fisipol UGM. Daftar untuk kupon angkringan dan zine.">
+<meta name="description" content="Maklumat Taman Sansiro: tentang asap yang dibiarkan dan hutan yang dikorbankan. Senin, 30 November 2026, Taman Sansiro Fisipol UGM. Daftar untuk kupon angkringan.">
 <meta property="og:title" content="Mimbar Bebas · Maklumat Taman Sansiro">
 <meta property="og:description" content="30 November 2026, 15.00 WIB, Taman Sansiro Fisipol UGM. Terbuka untuk seluruh elemen masyarakat dan mahasiswa.">
 <meta property="og:image" content="assets/gedung-sansiro.jpg">
@@ -173,40 +173,6 @@ blockquote.pull{margin:2.5rem 0;font-family:var(--display);font-weight:800;text-
 .after-note{margin:1.2rem 0 1rem;font-weight:600;max-width:46ch}
 .after{display:flex;flex-wrap:wrap;gap:.7rem}
 
-/* ZINE */
-.zine{background:var(--paper-2);color:var(--ink);padding:var(--gap) 0;overflow:hidden}
-.zine .wrap{display:grid;gap:2rem;align-items:center}
-.zine h2{font-size:clamp(3rem,7vw,7rem)}
-.zine .lead{font-size:1.15rem;max-width:42ch;margin:1.3rem 0 1.6rem}
-.zine-actions{display:flex;flex-wrap:wrap;gap:.7rem}
-.zine-state{font-size:.95rem;color:var(--ink-2);margin-top:1rem;max-width:46ch}
-.zine-state:empty{display:none}
-.stage{perspective:1400px;height:420px;display:grid;place-items:center;position:relative;touch-action:pan-y;cursor:pointer}
-.stack{position:relative;width:220px;aspect-ratio:1/1.414;transform-style:preserve-3d;transform:rotateX(18deg) rotateY(var(--ry,-22deg)) rotateZ(-4deg) scale(var(--s,1));transition:transform .6s var(--ease)}
-.stack.fan{--s:.6}
-.leaf{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s var(--ease);background:#f7f5f1;overflow:hidden}
-.leaf:nth-child(even){background:#efebe4}
-.leaf img{width:100%;height:100%;object-fit:cover}
-.leaf .ph{position:absolute;inset:0;padding:1.1rem;display:flex;flex-direction:column;color:var(--ink)}
-.leaf .ph .n{font-size:.8rem;color:var(--ink-2)}
-.leaf .ph .lines{margin-top:auto;display:grid;gap:7px}
-.leaf .ph .lines i{display:block;height:5px;background:rgba(27,21,18,.16)}
-.leaf .ph .lines i:nth-child(3n){width:72%}
-.leaf.cover{background:var(--red)}
-.leaf.cover .ph{color:var(--white)}
-.leaf.cover .ph .k{font-size:.82rem;font-weight:600}
-.leaf.cover .ph .t{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:4.4rem;line-height:.8;margin-top:auto}
-.leaf.cover .ph .t span{color:var(--soot)}
-.leaf.cover .ph .s{font-size:.82rem;margin-top:.6rem}
-.leaf:nth-child(1){transform:translateZ(0)}
-.leaf:nth-child(2){transform:translateZ(-6px) rotateZ(2deg)}
-.leaf:nth-child(3){transform:translateZ(-12px) rotateZ(-1.5deg)}
-.leaf:nth-child(4){transform:translateZ(-18px) rotateZ(3deg)}
-.stack.fan .leaf:nth-child(1){transform:translate3d(-96px,-10px,30px) rotateZ(-12deg)}
-.stack.fan .leaf:nth-child(2){transform:translate3d(-30px,4px,16px) rotateZ(-3deg)}
-.stack.fan .leaf:nth-child(3){transform:translate3d(36px,10px,2px) rotateZ(5deg)}
-.stack.fan .leaf:nth-child(4){transform:translate3d(100px,24px,-12px) rotateZ(13deg)}
-
 /* KTD */
 .ktd{background:var(--soot);color:var(--white);padding:var(--gap) 0}
 .ktd .wrap{display:grid;gap:2.5rem}
@@ -248,10 +214,6 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 
   .rd-head{grid-template-columns:auto 1fr;gap:3rem}
   .rd-grid{grid-template-columns:repeat(2,1fr);gap:5rem 4rem}
   .daftar .wrap{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2.5rem,5vw,5rem);align-items:start}
-  .zine .wrap{grid-template-columns:1fr 1fr}
-  .stage{height:460px;order:-1}
-  .stack{width:270px}
-  .stack.fan{--s:1}
   .ktd .wrap{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2.5rem,5vw,5rem);align-items:center}
 }
 @media (min-width:1000px){
@@ -280,16 +242,14 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 
 <a class="skip" href="#daftar">Langsung ke form registrasi</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></symbol>
   <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
-  <symbol id="i-open" viewBox="0 0 24 24"><path d="M4 19V5l8 3 8-3v14l-8 3-8-3ZM12 8v14"/></symbol>
 </svg>
 
 <header class="bar">
   <div class="wrap">
     <a class="org" href="#top"><img src="assets/logo.png" alt="" width="34" height="34"><div>GMNI Fisipol UGM<span>Dewan Pengurus Komisariat</span></div></a>
-    <nav aria-label="Bagian halaman"><a href="#maklumat">Maklumat</a><a href="#rundown">Rundown</a><a href="#zine">Zine</a><a href="#ktd">KTD</a></nav>
+    <nav aria-label="Bagian halaman"><a href="#maklumat">Maklumat</a><a href="#rundown">Rundown</a><a href="#ktd">KTD</a></nav>
     <a class="btn" href="#daftar">Daftar</a>
   </div>
 </header>
@@ -306,7 +266,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 
           <a class="btn" href="#daftar">Daftar &amp; ambil kupon angkringan</a>
           <a class="btn line" href="#rundown">Lihat rundown</a>
         </div>
-        <p class="note">Terbuka untuk seluruh elemen masyarakat dan mahasiswa. Gratis.</p>
+        <p class="note">Terbuka untuk seluruh elemen masyarakat dan mahasiswa.</p>
       </div>
       <figure class="halftone">
         <img src="assets/hero-fotokopi.png" alt="Gedung Fisipol UGM dengan spanduk #sadardibakar bergambar tangan terbakar yang mengangkat tiga jari" width="1248" height="1170" fetchpriority="high">
@@ -390,10 +350,9 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 
   <div class="wrap">
     <h2 id="df">Kupon angkringan</h2>
     <div>
-      <p class="why">Daftar di sini, sekali saja. Kode kupon langsung muncul di layar, dan zine edisi diskusi ini terbuka untukmu.</p>
+      <p class="why">Daftar di sini, sekali saja. Kode kupon langsung muncul di layar.</p>
       <ul class="gets">
         <li>Kode kupon untuk ditukar di meja angkringan</li>
-        <li>Akses unduh zine Mimbar Bebas</li>
         <li>Info pendaftaran KTD, 3–5 Desember di Sendangsari</li>
       </ul>
     </div>
@@ -402,7 +361,6 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 
         <h3>Formulir peserta</h3>
         <form id="reg" novalidate>
           <div class="field"><label for="nama">Nama</label><input id="nama" name="nama" autocomplete="name" required maxlength="80" placeholder="Nama panggilan juga boleh"><span class="err" id="e-nama"></span></div>
-          <div class="field"><label for="wa">Nomor WhatsApp</label><input id="wa" name="wa" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" placeholder="08xx xxxx xxxx" aria-describedby="h-wa"><span class="hint" id="h-wa">Hanya dipakai panitia untuk info acara.</span><span class="err" id="e-wa"></span></div>
           <div class="field"><label for="asal">Asal / instansi</label><input id="asal" name="asal" autocomplete="organization" required maxlength="100" placeholder="Kampus, komunitas, atau warga"><span class="err" id="e-asal"></span></div>
           <div class="field"><label for="prodi">Prodi &amp; angkatan <span class="opt">(boleh kosong)</span></label><input id="prodi" name="prodi" maxlength="80" placeholder="Misal: DPP 2025"></div>
           <fieldset class="field">
@@ -420,23 +378,6 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 
           <p class="privacy">Data hanya dipakai panitia DPK GMNI Fisipol UGM untuk logistik konsumsi dan laporan acara.</p>
         </form>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="zine" id="zine" aria-labelledby="zn">
-  <div class="wrap">
-    <div class="stage" id="stage">
-      <div class="stack" id="stack" role="img" aria-label="Mockup tiga dimensi lembaran zine Mimbar Bebas"></div>
-    </div>
-    <div class="rise">
-      <h2 id="zn">Zine Mimbar Bebas</h2>
-      <p class="lead" style="--i:1">Bacaan pendamping diskusi, dalam bentuk digital supaya tidak perlu kertas tambahan. Ketuk lembarannya untuk membuka.</p>
-      <div class="zine-actions" style="--i:2">
-        <button class="btn line" type="button" id="fan"><svg class="i"><use href="#i-open"/></svg><span>Buka lembaran</span></button>
-        <a class="btn red" id="zine-dl" href="#daftar" aria-disabled="true"><svg class="i"><use href="#i-dl"/></svg><span>Daftar dulu untuk unduh</span></a>
-      </div>
-      <p class="zine-state" id="zine-state" style="--i:3"></p>
     </div>
   </div>
 </section>
@@ -466,7 +407,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 
 <footer>
   <div class="wrap">
     <p class="big" data-fit>Marhaen menang!</p>
-    <div class="row"><span>Merdeka! GMNI Jaya!</span><span class="credit">Foto karhutla: MWul, CC BY 4.0, via Wikimedia Commons.</span><span>DPK GMNI Fisipol UGM · <a href="https://instagram.com/gmnifisipolugm" target="_blank" rel="noopener">@gmnifisipolugm</a></span></div>
+    <div class="row"><span>Merdeka! GMNI Jaya!</span><span class="credit"><a href="https://commons.wikimedia.org/w/index.php?curid=197924582">Foto karhutla: MWul</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, dipotong.</span><span>DPK GMNI Fisipol UGM · <a href="https://instagram.com/gmnifisipolugm" target="_blank" rel="noopener">@gmnifisipolugm</a></span></div>
   </div>
 </footer>
 
@@ -475,10 +416,6 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 
 const CONFIG = {
   // URL Web App Google Apps Script (lihat PANDUAN.md langkah 2).
   SCRIPT_URL: "https://script.google.com/macros/s/AKfycbzESijpwUteO4cpSCjRnuiKpNmh2Cs69FCE1thzqCkGQp_RO7UmOXKb75JG1P0WVWXN/exec",
-  // Isi setelah zine selesai di-scan, misal "zine/zine-mimbar-bebas.pdf" (maks 5 MB).
-  ZINE_URL: "",
-  // Gambar halaman zine untuk mockup 3D, urut dari sampul. Kosongkan = mockup placeholder.
-  ZINE_PAGES: [],
   WA_KTD: "6281289876436",
   EVENT_DATE: "2026-11-30"
 };
@@ -565,36 +502,20 @@ tickRundown(); setInterval(tickRundown, 30000);
   requestAnimationFrame(loop);
 })();
 
-/* ---------- zine 3D ---------- */
-const stack = $("#stack");
-(() => {
-  const pages = CONFIG.ZINE_PAGES.length ? CONFIG.ZINE_PAGES.slice(0,4) : null;
-  const html = [];
-  for (let i=0;i<4;i++){
-    if (pages && pages[i]) { html.push(`<div class="leaf"><img src="${pages[i]}" alt="" loading="lazy"></div>`); continue; }
-    if (i===0) html.push(`<div class="leaf cover"><div class="ph"><span class="k">Zine · edisi Mimbar Bebas</span><span class="t">As<span>a</span>p</span><span class="s">Taman Sansiro, 30.11.2026</span></div></div>`);
-    else html.push(`<div class="leaf"><div class="ph"><span class="n">hal. ${i+1}</span><div class="lines">${"<i></i>".repeat(9)}</div></div></div>`);
-  }
-  stack.innerHTML = html.join("");
-  const fan = $("#fan"); let open = false;
-  const toggle = () => { open=!open; stack.classList.toggle("fan",open); fan.querySelector("span").textContent = open ? "Rapikan lembaran" : "Buka lembaran"; };
-  fan.addEventListener("click", toggle); $("#stage").addEventListener("click", toggle);
-  if (!reduce && matchMedia("(pointer:fine)").matches){
-    const st=$("#stage");
-    st.addEventListener("pointermove", e => { const r=st.getBoundingClientRect(); const px=(e.clientX-r.left)/r.width-.5; stack.style.setProperty("--ry", (-22+px*30).toFixed(1)+"deg"); });
-    st.addEventListener("pointerleave", () => stack.style.setProperty("--ry","-22deg"));
-  }
-})();
-
 /* ---------- registrasi ---------- */
 const area = $("#form-area");
-const normWA = v => { let d = v.replace(/[^\d+]/g,""); if (d.startsWith("+")) d=d.slice(1); if (d.startsWith("0")) d="62"+d.slice(1); if (d.startsWith("8")) d="62"+d; return d; };
+// ID acak per perangkat supaya kirim ulang (sinyal putus) tidak membuat kupon dobel.
+let memId;
+function deviceId(){
+  const make = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2,"0")).join("");
+  try{ let id = localStorage.getItem(STORE+"-id"); if (!id){ id = make(); localStorage.setItem(STORE+"-id", id); } return id; }
+  catch{ return memId ||= make(); }
+}
 function setErr(id, text){ const f=$("#"+id).closest(".field"); $("#e-"+id).textContent=text||""; text?f.setAttribute("data-invalid",""):f.removeAttribute("data-invalid"); $("#"+id).setAttribute("aria-invalid", text?"true":"false"); }
 function validate(){
   let ok=true;
-  const n=$("#nama").value.trim(), w=normWA($("#wa").value), a=$("#asal").value.trim();
+  const n=$("#nama").value.trim(), a=$("#asal").value.trim();
   if (n.length<2){ setErr("nama","Tulis namamu, minimal 2 huruf."); ok=false; } else setErr("nama");
-  if (!/^62\d{8,13}$/.test(w)){ setErr("wa","Nomor WhatsApp belum benar. Contoh: 0812 3456 7890."); ok=false; } else setErr("wa");
   if (a.length<2){ setErr("asal","Tulis asal kampus, komunitas, atau tulis “warga”."); ok=false; } else setErr("asal");
   return ok;
 }
@@ -606,11 +527,11 @@ async function post(payload){
 (() => {
   const form=$("#reg"); if (!form) return;
   const msg=$("#form-msg"), btn=$("#submit");
-  ["nama","wa","asal"].forEach(id => $("#"+id).addEventListener("blur", () => { if ($("#"+id).value) validate(); }));
+  ["nama","asal"].forEach(id => $("#"+id).addEventListener("blur", () => { if ($("#"+id).value) validate(); }));
   form.addEventListener("submit", async e => {
     e.preventDefault(); msg.textContent="";
     if (!validate()){ form.querySelector("[aria-invalid=true]")?.focus(); return; }
-    const data = {action:"register", nama:$("#nama").value.trim(), wa:normWA($("#wa").value), asal:$("#asal").value.trim(), prodi:$("#prodi").value.trim(), transport:(form.transport.value||""), ua:navigator.userAgent.slice(0,160)};
+    const data = {action:"register", nama:$("#nama").value.trim(), id:deviceId(), asal:$("#asal").value.trim(), prodi:$("#prodi").value.trim(), transport:(form.transport.value||""), ua:navigator.userAgent.slice(0,160)};
     btn.disabled=true; btn.classList.add("loading"); btn.querySelector(".lbl").textContent="Mengirim…";
     try{
       let res;
@@ -618,7 +539,7 @@ async function post(payload){
       else res = await post(data);
       if (!res.ok) throw new Error(res.error||"gagal");
       const saved = {nama:data.nama, asal:data.asal, kode:res.kode, demo:!!res.demo, dupe:!!res.duplikat};
-      localStorage.setItem(STORE, JSON.stringify(saved));
+      try{ localStorage.setItem(STORE, JSON.stringify(saved)); }catch{}
       showTicket(saved, true);
     }catch(err){
       msg.textContent = navigator.onLine ? "Pendaftaran belum terkirim. Coba tekan tombol sekali lagi; kalau masih gagal, daftar langsung di meja registrasi." : "Koneksimu terputus. Sambungkan internet lalu tekan tombol lagi.";
@@ -635,31 +556,16 @@ function showTicket(s, animate){
       <h3>Sudah terdaftar</h3>
       <p class="who">${esc(s.nama)} · ${esc(s.asal)}</p>
       <div class="code"><div><small>Kode kupon</small><b>${esc(s.kode)}</b></div><div style="text-align:right"><small>Senin</small><strong>30.11.2026</strong></div></div>
-      ${s.dupe?`<p class="demo" style="color:var(--ink-2)">Nomor ini sudah pernah terdaftar, jadi kodenya sama seperti sebelumnya.</p>`:""}
+      ${s.dupe?`<p class="demo" style="color:var(--ink-2)">Perangkat ini sudah pernah terdaftar, jadi kodenya sama seperti sebelumnya.</p>`:""}
       ${s.demo?`<p class="demo">Mode uji: data belum tersimpan karena SCRIPT_URL belum diisi.</p>`:""}
     </div>
     <p class="after-note">Tunjukkan layar ini di meja angkringan. Kuponmu tetap tersimpan kalau halaman ini dibuka lagi dari HP yang sama.</p>
     <div class="after">
-      <a class="btn" href="#zine"><svg class="i"><use href="#i-dl"/></svg>Buka zine</a>
-      <a class="btn line" href="#ktd">Lanjut ke info KTD</a>
+      <a class="btn" href="#ktd">Lanjut ke info KTD</a>
     </div>`;
   if (animate) $("#ticket").focus({preventScroll:true});
-  unlockZine(s); setWA(s);
+  setWA(s);
 }
-
-/* ---------- zine unlock + tracking ---------- */
-function unlockZine(s){
-  const a=$("#zine-dl"), st=$("#zine-state");
-  if (CONFIG.ZINE_URL){
-    a.href=CONFIG.ZINE_URL; a.setAttribute("download",""); a.removeAttribute("aria-disabled");
-    a.querySelector("span").textContent="Unduh zine (PDF)"; st.textContent="";
-    a.onclick = () => { if (CONFIG.SCRIPT_URL) navigator.sendBeacon?.(CONFIG.SCRIPT_URL, new Blob([JSON.stringify({action:"zine",kode:s.kode})],{type:"text/plain"})); };
-  } else {
-    a.removeAttribute("href"); a.setAttribute("aria-disabled","true");
-    a.querySelector("span").textContent="Zine segera dibuka"; st.textContent="Zine sedang di-scan. Tombol unduh aktif di halaman ini begitu file-nya diunggah, kuponmu tetap tersimpan.";
-  }
-}
-$("#zine-dl").addEventListener("click", e => { const a=$("#zine-dl"); if (a.getAttribute("aria-disabled")==="true" && !a.getAttribute("href")) e.preventDefault(); });
 
 /* ---------- WhatsApp KTD ---------- */
 function setWA(s){
@@ -670,7 +576,6 @@ function setWA(s){
 
 /* ---------- restore ---------- */
 try{ const s=JSON.parse(localStorage.getItem(STORE)||"null"); if (s&&s.kode&&!(s.demo&&CONFIG.SCRIPT_URL)) showTicket(s,false); else { setWA(null); if (s&&s.demo) localStorage.removeItem(STORE); } }catch{ setWA(null); }
-if (!localStorage.getItem(STORE)) $("#zine-state").textContent="Zine terbuka setelah kamu mendaftar.";
 </script>
 </body>
 </html>
